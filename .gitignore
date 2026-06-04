@@ -14,6 +14,14 @@ firebase_config.json
 # ChromaDB / Vector DB
 chroma_db/
 db/
+
+dataset.pdf
+flowchart.docx
+png2jpg.zip
+Pre_Doc1.xlsx
+Problem statement.docx
+firebase_config.json 
+
 *.bin
 *.sqlite3
 
